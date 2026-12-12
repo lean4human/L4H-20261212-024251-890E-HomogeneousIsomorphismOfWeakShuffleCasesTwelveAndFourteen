@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-024251-890E-HomogeneousIsomorphismOfWeakShuffleCasesTwelveAndFourteen",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every field $K$ of characteristic zero, are Mammez’s three-letter weak shuffle algebras $C_{12}=(A,\\star_{12})$ and $C_{14}=(A,\\star_{14})$ homogeneously isomorphic over $K$? That is, does there exist a $K$-linear bijection $\\Phi\\colon A\\to A$ that fixes the empty word, satisfies $\\Phi(p\\star_{12}q)=\\Phi(p)\\star_{14}\\Phi(q)$ for all $p,q\\in A$, and maps the component of words of length $n$ onto the corresponding component for every $n\\ge 0$?",
+          "title": "Homogeneous isomorphism in Mammez’s weak shuffle cases twelve and fourteen",
+          "value": "The answer determines whether these two cases belong to the same homogeneous isomorphism class in the classification on three letters."
+        },
+        "zh": {
+          "statement": "对于任意特征零的域 $K$，Mammez 的两个三字母弱洗牌代数 $C_{12}=(A,\\star_{12})$ 与 $C_{14}=(A,\\star_{14})$ 在 $K$ 上是否齐次同构？也就是说，是否存在一个 $K$ 线性双射 $\\Phi\\colon A\\to A$，固定空词，对所有 $p,q\\in A$ 满足 $\\Phi(p\\star_{12}q)=\\Phi(p)\\star_{14}\\Phi(q)$，并且对每个 $n\\ge 0$ 都将词长为 $n$ 的齐次分量映到对应的整个齐次分量？",
+          "title": "Mammez 的第十二和第十四种弱洗牌代数是否齐次同构",
+          "value": "解答将判定三字母弱洗牌代数分类中的这两种情形是否属于同一个齐次同构类。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Cécile Mammez"
+        ],
+        "locator": "Weak stuffle algebras, third arXiv version. Section Two, subsection Three, the case table on page sixteen and the final paragraph of the proof of Proposition Twenty on page seventeen.",
+        "path": "README.md",
+        "prior_credit": "Cécile Mammez defined both weak shuffle products and reported that the invariants used in the proof of Proposition Twenty leave their homogeneous isomorphism undecided.",
+        "revision": "a2340dfe65b7e806999472f26812e2f49d20a389",
+        "sha256": "ab17bbe43c5007a969b883c0269ec21e24176dfbd5518d204cc5f00b4825a5d1"
+      },
+      "state": "preparing",
+      "target_digest": "222aed9d0af30d02d1b11676281ee32928afba1f26d058eebd0ef413a57372d5"
+    }
+  }
 }
