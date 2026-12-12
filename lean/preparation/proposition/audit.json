@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The list basis contains the empty list and words of every positive length. Finite support constrains linear combinations of words.",
+      "clause": "field-and-word-space",
+      "conclusion": "For each permitted field, the same vector space of words carries both products, and the existence of an isomorphism is asserted over that field.",
+      "definitions": "Finite-support coefficients on lists of the three finite indices form the vector space on finite words in Definition Eight.",
+      "dependencies": "This clause uses the standard finite-list and finite-support constructions. The length of a list agrees with the word-length grading.",
+      "hypotheses": "The Field and CharZero instances express the field setting stated in Propositions Twelve and Thirteen and used in Proposition Twenty.",
+      "nonvacuity": "The rationals instantiate the field hypotheses and the three distinct finite indices instantiate the prescribed alphabet.",
+      "quantifiers": "The field binder is universal and precedes the choice of a linear equivalence. The alphabet is fixed for each field.",
+      "scope_and_credit": "Definition Eight establishes Mammez’s word space on page four. The two normalizing propositions on page nine supply the field context for her comparison.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Every ordered pair involving the third letter and a different letter has coefficient zero in both cases. The third diagonal entry remains one.",
+      "clause": "case-coefficients",
+      "conclusion": "Both tables give one for the first letter followed by the second. The entry for the second followed by the first is zero in twelve and one in fourteen.",
+      "definitions": "The three indices in increasing order encode the three letters in alphabetical order. Equality of indices assigns the diagonal value one.",
+      "dependencies": "The first coefficient table determines the second coefficient by transposition off the diagonal and by the equal diagonal entries in these cases.",
+      "hypotheses": "The seventh through twelfth tuple entries on page sixteen are all one for both cases. Theorem Ten transposes the first coefficient off the diagonal.",
+      "nonvacuity": "The first two indices are distinct, so the ordered entry distinguishing the tables occurs in the specified domain over every allowed field.",
+      "quantifiers": "Each ordered pair of the three fixed letters receives a coefficient in each of the two independently defined tables.",
+      "scope_and_credit": "These are Mammez’s twelfth and fourteenth tuples from Section Two, subsection Three, on page sixteen of the third arXiv version.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Either empty input returns the other basis word. The recursions include coincident heads, and the finite sums send a zero input to zero.",
+      "clause": "bilinear-word-product",
+      "conclusion": "The left branch removes the first head and uses the original ordered coefficient. The right branch removes the second head and uses the transposed coefficient.",
+      "definitions": "The outer recursion shortens the left list and the inner recursion shortens the right list. Linear prefixing restores the selected head to each word in the branch.",
+      "dependencies": "Both recursive calls use a predecessor supplied by a list recursor. Linear prefixing and the two finite sums implement the stated bilinear extension.",
+      "hypotheses": "A weak shuffle has zero contraction by Definition Nine. The two case tables give the coefficients for the two surviving recursive branches.",
+      "nonvacuity": "The both-empty recursion gives the empty-word basis vector with coefficient one, which is nonzero over every allowed field.",
+      "quantifiers": "Both recursions range over every pair of finite words, and both finite sums extend the resulting product to arbitrary word combinations.",
+      "scope_and_credit": "Mammez gives the general recurrence in Definition Nine and the relevant coefficient relation in Theorem Ten, both on page five.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty list represents the degree-zero basis word and the required equality uses its coefficient-one basis vector.",
+      "clause": "linear-equivalence-and-unit",
+      "conclusion": "The equivalence sends the case-twelve unit to the case-fourteen unit, which is the same specified basis vector in the common word space.",
+      "definitions": "A Lean linear equivalence is a linear bijection over the given field. The empty-word unit is the basis vector supported at the empty list.",
+      "dependencies": "The unit follows from the recurrence. A surjective multiplicative linear map transports the source unit to the target unit, so making preservation explicit is faithful.",
+      "hypotheses": "The two recursive products have that element as their unit by the two empty-word cases of Definition Nine.",
+      "nonvacuity": "The coefficient-one empty-word basis vector is nonzero and gives a definite element that the witness must fix.",
+      "quantifiers": "One linear equivalence is chosen after the field, and the same equivalence must satisfy the unit, product and grading clauses.",
+      "scope_and_credit": "This is the linear and unital part of the homogeneous algebra isomorphism considered by Mammez in Proposition Twenty.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The identity applies to zero, the empty-word unit and arbitrary finite sums, including elements supported in several degrees.",
+      "clause": "preserves-multiplication",
+      "conclusion": "The image of the case-twelve product must equal the case-fourteen product of the two images in the given order of conversion.",
+      "definitions": "The product on each side is the bilinear extension of that side’s word product with its own coefficient table.",
+      "dependencies": "The same linear equivalence appears on both sides, and the product definition applies the table before the map for twelve and after it for fourteen.",
+      "hypotheses": "Both products come from the same field and three-letter basis and use the respective cases from Mammez’s list of weak shuffles.",
+      "nonvacuity": "Basis words and their linear combinations are allowed, including pairs whose recursion uses the off-diagonal entry distinguishing the two tables.",
+      "quantifiers": "For the chosen equivalence, the product preservation identity is required for every pair of elements of the full word space.",
+      "scope_and_credit": "Proposition Twenty compares the algebras with their specified weak shuffle products. Choosing the direction from twelve to fourteen represents the symmetric isomorphism question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The natural degree includes zero. The zero vector belongs to every component, and vectors of mixed support are covered by the universal quantifier.",
+      "clause": "preserves-each-word-length",
+      "conclusion": "Forward membership sends the source component into the target component. Surjectivity and reverse membership give a preimage in the source component for every vector in the target component.",
+      "definitions": "Membership in a word-length component means all coefficients on words of a different length vanish. The same predicate is used in the target.",
+      "dependencies": "Finite-support coefficients express component membership. The inverse of the same linear equivalence gives the preimage required for the onto reading.",
+      "hypotheses": "By Definition Eight the grading is by word length. The linear equivalence is surjective on the entire word space.",
+      "nonvacuity": "Powers of the first letter provide a basis word in each natural degree, so the component-preservation conditions concern nonzero components.",
+      "quantifiers": "For the same equivalence, both directions of membership are required for every natural length and every vector in the source space.",
+      "scope_and_credit": "Proposition Twenty explicitly uses homogeneous isomorphism, and Definition Eight specifies the grading to which that qualification refers.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f7831cf3cdf34851b8d08ee2381d90e726c7016142a92a1c90793a353437d539",
+  "repository": "lean4human/L4H-20261212-024251-890E-HomogeneousIsomorphismOfWeakShuffleCasesTwelveAndFourteen",
+  "reviewer_operation": "site-review-9ZQEgIxWVtZ9N36jdnsEdz9FZiIQafsqdn_yWEZ8iyw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Proposition Twenty specifies homogeneous algebra isomorphism, and the final paragraph of its proof explicitly singles out the twelfth and fourteenth cases as the second unresolved pair. The target takes the coefficient tuples from the page sixteen table, the field context from the propositions invoked in that proof, and the word space, unit, product and grading from Definitions Eight and Nine and Theorem Ten. The frozen statement and target quantify over each permitted field, ask for one equivalence with the source and target products in the specified order, and require it to preserve multiplication and carry every homogeneous component onto the corresponding component. These clauses cover the entire question about this pair.",
+  "source_digest": "ab17bbe43c5007a969b883c0269ec21e24176dfbd5518d204cc5f00b4825a5d1",
+  "target_id": "proposition"
+}

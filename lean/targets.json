@@ -24,6 +24,30 @@
           "value": "解答将判定三字母弱洗牌代数分类中的这两种情形是否属于同一个齐次同构类。"
         }
       },
+      "review": {
+        "boundary_cases": "Both left and right empty-word bases are included. Equal heads use the diagonal coefficient twice, degree zero is included, and membership conditions also cover the zero vector and elements supported in several degrees.",
+        "correspondence": {
+          "conclusion": "For each field there exists a linear bijection from case twelve to case fourteen that fixes the empty word, intertwines multiplication on all pairs of elements and maps every word-length component onto the corresponding component.",
+          "correspondence": "Finite support on lists represents the basis of words. Two nested recursions implement the word product and sums give its bilinear extension. The linear equivalence carries both membership directions for each homogeneous component.",
+          "definitions": "Definitions Eight and Nine give the word space, word-length grading, empty-word unit and recurrence. Theorem Ten fixes the relation between off-diagonal coefficients. The two tuples on page sixteen give the entries explicitly.",
+          "hypotheses": "Use the characteristic-zero field setting of Propositions Twelve and Thirteen, which the proof of Proposition Twenty invokes. For each such field the alphabet has precisely three distinct letters, and the two tuples contain only fixed zero and one entries.",
+          "reviewer": "site-review-9ZQEgIxWVtZ9N36jdnsEdz9FZiIQafsqdn_yWEZ8iyw",
+          "scope": "This target is the second unresolved pair in the final paragraph of the proof of Proposition Twenty. Its affirmative existence statement makes a proof or negation of exactly that assertion admissible.",
+          "source_statement": "The final paragraph of the proof of Proposition Twenty on page seventeen of Mammez’s third arXiv version asks whether the twelfth and fourteenth three-letter cases are isomorphic in the homogeneous sense stated just above it."
+        },
+        "dependencies": "The mathematical source supplies the weak shuffle laws for the listed cases. The target defines the coefficients, recurrence and bilinear extension locally and needs only the Mathlib interfaces for finite lists, finite support, fields and linear equivalences.",
+        "domains": "Scalars range over arbitrary characteristic-zero fields. Both recursive inputs range over all finite words on the fixed three-letter alphabet. Both multiplicative inputs range over the full vector space, with finite support.",
+        "evidence": {
+          "audit_sha256": "92632cb92e9d7ccf206654761b1ba3081797c2ce632065ca2b46a68fcad1212c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f7831cf3cdf34851b8d08ee2381d90e726c7016142a92a1c90793a353437d539"
+        },
+        "nonvacuity": "Characteristic-zero fields exist, for example the rationals. The two cases each have an explicit product and the word space has an empty word and a nonempty component in every natural degree. The equivalence must work on that entire space.",
+        "preparer": "site-publication-a2340dfe65b7e806999472f26812e2f49d20a389",
+        "reviewer": "site-review-9ZQEgIxWVtZ9N36jdnsEdz9FZiIQafsqdn_yWEZ8iyw",
+        "source_sha256": "ab17bbe43c5007a969b883c0269ec21e24176dfbd5518d204cc5f00b4825a5d1",
+        "target_digest": "222aed9d0af30d02d1b11676281ee32928afba1f26d058eebd0ef413a57372d5"
+      },
       "source": {
         "authors": [
           "Cécile Mammez"
@@ -34,7 +58,7 @@
         "revision": "a2340dfe65b7e806999472f26812e2f49d20a389",
         "sha256": "ab17bbe43c5007a969b883c0269ec21e24176dfbd5518d204cc5f00b4825a5d1"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "222aed9d0af30d02d1b11676281ee32928afba1f26d058eebd0ef413a57372d5"
     }
   }
