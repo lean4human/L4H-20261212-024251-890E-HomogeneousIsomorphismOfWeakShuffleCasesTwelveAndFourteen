@@ -3,11 +3,11 @@ import ShuffleRanks
 
 open ShuffleWords ShuffleRanks
 
-universe u
+universe u_1
 
-theorem wishpool_disproof : ¬ wishpool_target_prop.{u} := by
+theorem wishpool_disproof : ¬ wishpool_target_prop.{u_1} := by
   intro success
-  let K := ULift.{u} ℚ
+  let K := ULift.{u_1} ℚ
   let charZeroK : CharZero K := by
     refine ⟨?_⟩
     intro a b h
